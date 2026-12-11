@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ویترین طلاهای ۱۸ عیار قُبه، نرخ طلا و بازار ویژهٔ همکاران.">
+  <meta name="theme-color" content="#171310">
+  <title>قُبه | ویترین طلا</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/storefront.css">
+  <script defer src="js/shared.js"></script>
+  <script defer src="js/storefront.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">رفتن به محتوا</a>
+  <header class="site-header">
+    <div class="wrap navigation">
+      <a class="brand" href="index.html" aria-label="قُبه، صفحهٔ نخست">
+        <img src="assets/mark.svg" width="44" height="44" alt="">
+        <span><strong>قُبه</strong><small lang="en" dir="ltr">GHOBH</small></span>
+      </a>
+      <nav class="site-links" aria-label="منوی ویترین">
+        <a href="index.html" aria-current="page">خانه</a>
+        <a href="#collection">ویترین طلا</a>
+        <a href="#gold-rates">نرخ طلا</a>
+        <a href="#purchase-guide">راهنمای خرید</a>
+        <a href="#contact">تماس با ما</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-button theme-toggle" data-theme-toggle aria-label="نمای روشن" aria-pressed="false"><span data-icon="sun"></span><span data-icon="moon"></span></button>
+        <a class="button button-outline partner-link" href="partners.html"><span data-icon="lock"></span> ورود همکاران</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="rates" id="gold-rates" aria-labelledby="rates-title">
+      <div class="wrap rate-strip">
+        <div class="rate-heading">
+          <div class="rate-symbol" data-icon="activity"></div>
+          <div><h2 id="rates-title">تابلوی نرخ طلا</h2><p><span class="live-dot"></span> نرخ نمایشی <time data-quote-time></time></p></div>
+        </div>
+        <div class="rate-list">
+          <div class="rate-item"><span>طلای ۱۸ عیار · هر گرم</span><strong data-quote="gold18">۱۴٬۸۲۰٬۰۰۰</strong> <small>تومان</small></div>
+          <div class="rate-item"><span>طلای ۲۱ عیار · هر گرم</span><strong data-quote="gold21">۱۷٬۲۹۰٬۰۰۰</strong> <small>تومان</small></div>
+          <div class="rate-item"><span>طلای ۲۴ عیار · هر گرم</span><strong data-quote="gold24">۱۹٬۷۶۰٬۰۰۰</strong> <small>تومان</small></div>
+          <div class="rate-item"><span>مظنهٔ طلا · هر مثقال</span><strong data-quote="mithqal">۶۴٬۱۹۷٬۰۰۰</strong> <small>تومان</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-layout">
+        <div class="hero-visual" role="img" aria-label="دو انگشتر طلای برجسته روی سنگ"></div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> گالری طلای قُبه</p>
+          <h1 id="hero-title">طلا، برای <em>ماندن.</em></h1>
+          <p class="hero-description">از انگشترهای چشم‌گیر تا زنجیرهای ظریف. طلاهای ۱۸ عیار قُبه را ببینید و برای انتخاب و خرید با ما تماس بگیرید.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#collection">دیدن ویترین <span data-icon="arrow-left"></span></a>
+            <a class="hero-contact" href="#contact"><span data-icon="phone"></span> تماس با فروشگاه</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection wrap" id="collection" aria-labelledby="collection-title">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow"><span aria-hidden="true">✦</span> طلای ۱۸ عیار</p>
+          <h2 id="collection-title">ویترین قُبه</h2>
+        </div>
+        <label class="catalog-search">
+          <span class="visually-hidden">جست‌وجو در ویترین</span>
+          <span data-icon="search"></span>
+          <input type="search" id="product-search" placeholder="نام، دسته یا کد محصول" autocomplete="off">
+        </label>
+      </div>
+      <div class="filters" id="product-filters" role="group" aria-label="دسته‌بندی طلاها"></div>
+      <p class="catalog-count muted" id="product-count" role="status"></p>
+      <div class="catalog-empty" id="product-empty" hidden><p>محصولی با این مشخصات پیدا نشد.</p><button type="button" class="text-link">نمایش همهٔ طلاها</button></div>
+      <div class="product-grid" id="products"></div>
+      <template id="product-card">
+        <article class="product-card">
+          <button class="product-trigger" type="button">
+            <span class="product-photo"><img width="617" height="617" alt="" loading="lazy"><span class="product-badge"></span></span>
+            <span class="product-content">
+              <span><strong class="product-name"></strong><small class="product-meta"></small></span>
+              <span class="product-arrow" data-icon="up-left"></span>
+            </span>
+          </button>
+        </article>
+      </template>
+    </section>
+
+    <section class="trade-banner wrap" aria-labelledby="trade-title">
+      <div class="trade-feature">
+        <div class="trade-photo" aria-hidden="true"></div>
+        <div>
+          <p class="eyebrow"><span aria-hidden="true">✦</span> ویژهٔ طلافروشان</p>
+          <h2 id="trade-title">بازار همکاران قُبه</h2>
+          <p>نرخ طلای آب‌شده، موجودی ویژهٔ همکاران و ثبت سفارش از پنل اختصاصی.</p>
+          <a class="button button-outline" href="partners.html">ورود به پنل همکاران <span data-icon="arrow-left"></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="purchase-guide wrap" id="purchase-guide" aria-labelledby="guide-title">
+      <div class="guide-photo" role="img" aria-label="پرداخت‌کاری یک انگشتر در کارگاه طلاسازی"></div>
+      <div class="guide-content">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> راهنمای خرید</p>
+        <h2 id="guide-title">از انتخاب تا خرید</h2>
+        <details open><summary>چطور طلا سفارش بدهم؟</summary><p>قطعه را در ویترین انتخاب کنید، کد آن را بردارید و با فروشگاه تماس بگیرید. موجودی، اندازه و تحویل در تماس هماهنگ می‌شود.</p></details>
+        <details><summary>قیمت نهایی را کجا بپرسم؟</summary><p>برای قیمت روزِ قطعه، کد محصول را تلفنی اعلام کنید. تابلوی نرخ طلا در این دمو برای آشنایی با نمایش قیمت هر گرم و مظنه است.</p></details>
+        <details><summary>همکاران چطور سفارش ثبت می‌کنند؟</summary><p>در بازار همکاران، کالا و وزن را مشخص کنید یا درخواست فروش آب‌شده ثبت کنید. ادامهٔ هماهنگی برای تأیید، تسویه و تحویل تلفنی است.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="store-footer" id="contact">
+    <div class="wrap footer-main">
+      <div>
+        <a class="brand" href="index.html" aria-label="قُبه، صفحهٔ نخست">
+          <img src="assets/mark.svg" width="44" height="44" alt="">
+          <span><strong>قُبه</strong><small lang="en" dir="ltr">GHOBH</small></span>
+        </a>
+        <p>ویترین طلای ۱۸ عیار و بازار همکاران</p>
+      </div>
+      <div>
+        <h2>تماس با فروشگاه</h2>
+        <p>برای قیمت روز، موجودی و هماهنگی خرید</p>
+        <a class="contact-number" href="tel:+986100000000"><span data-icon="phone"></span><bdi>۰۶۱–۰۰۰۰۰۰۰۰</bdi></a>
+        <small>شمارهٔ نمایشی</small>
+      </div>
+    </div>
+    <div class="wrap footer-bottom"><span>قُبه</span><span>نسخهٔ نمایشی فروشگاه</span></div>
+  </footer>
+
+  <dialog class="dialog product-dialog" id="product-dialog" aria-labelledby="product-title">
+    <form method="dialog" class="dialog-close"><button type="submit" class="icon-button" aria-label="بستن"><span data-icon="x"></span></button></form>
+    <div class="product-detail">
+      <img class="detail-photo" width="617" height="617" alt="">
+      <div class="detail-content">
+        <p class="eyebrow" data-product-code></p>
+        <h2 id="product-title"></h2>
+        <p class="detail-description"></p>
+        <dl class="facts"><div><dt>عیار</dt><dd>۱۸ عیار</dd></div><div><dt>وزن نمونه</dt><dd data-product-weight></dd></div></dl>
+        <a class="button button-dark" href="tel:+986100000000"><span data-icon="phone"></span> استعلام قیمت و خرید</a>
+        <p class="muted small">برای هماهنگی، کد محصول را اعلام کنید. شمارهٔ تماس نمایشی است.</p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

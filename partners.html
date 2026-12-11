@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171310">
+  <title>بازار همکاران | قُبه</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/partners.css">
+  <script defer src="js/shared.js"></script>
+  <script defer src="js/partner-data.js"></script>
+  <script defer src="js/partners.js"></script>
+</head>
+<body class="partners-page">
+  <a class="skip-link" href="#main">رفتن به محتوا</a>
+  <main id="main">
+    <div class="login-layout" id="login-view">
+      <div class="login-panel">
+        <div class="login-header">
+          <a class="brand" href="index.html" aria-label="قُبه، صفحهٔ نخست">
+            <img src="assets/mark.svg" width="44" height="44" alt=""><span><strong>قُبه</strong><small lang="en" dir="ltr">GHOBH</small></span>
+          </a>
+          <div class="header-actions">
+            <a class="text-link" href="index.html">بازگشت به ویترین <span data-icon="arrow-left"></span></a>
+            <button type="button" class="icon-button theme-toggle" data-theme-toggle aria-label="نمای روشن" aria-pressed="false"><span data-icon="sun"></span><span data-icon="moon"></span></button>
+          </div>
+        </div>
+        <div class="login-content">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> بازار همکاران قُبه</p>
+          <h1 id="login-title" tabindex="-1">ورود همکاران</h1>
+          <p class="muted">برای دیدن نرخ طلای آب‌شده، ثبت سفارش و بررسی حساب وارد شوید.</p>
+          <form id="login-form" class="form-stack">
+            <label for="phone">شماره همراه</label>
+            <input id="phone" type="tel" inputmode="tel" autocomplete="off" maxlength="24" dir="ltr" placeholder="۰۹۱۲•••••••" required>
+            <label for="password">رمز عبور</label>
+            <div class="input-action">
+              <input id="password" type="password" autocomplete="off" maxlength="80" dir="ltr" required>
+              <button type="button" class="icon-button" id="toggle-password" aria-label="نمایش رمز عبور" aria-pressed="false"><span data-icon="eye"></span></button>
+            </div>
+            <p id="login-error" class="form-error" role="alert" hidden></p>
+            <button type="submit" class="button button-dark">ورود به پنل همکاران <span data-icon="arrow-left"></span></button>
+          </form>
+          <aside class="demo-access" aria-label="حساب نمایشی">
+            <div><strong>حساب نمایشی</strong><p><bdi dir="ltr">۰۹۱۲۰۰۰۰۰۰۰</bdi><span aria-hidden="true"> · </span><bdi dir="ltr">Ghobh1405</bdi></p></div>
+            <button type="button" class="text-link" id="fill-demo">پر کردن فرم</button>
+          </aside>
+        </div>
+        <p class="login-footer">قُبه · نسخهٔ نمایشی پنل همکاران</p>
+      </div>
+      <div class="login-visual">
+        <div class="trade-photo" role="img" aria-label="شمش‌های طلای ریخته‌گری‌شده"></div>
+        <div class="login-visual-copy">
+          <img src="assets/mark.svg" width="58" height="58" alt="">
+          <p>بازار همکاران قُبه</p>
+          <small>طلای آب‌شده و معاملات ویژهٔ طلافروشان</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="dashboard" id="dashboard" hidden>
+      <aside class="sidebar">
+        <a class="brand" href="index.html" aria-label="قُبه، صفحهٔ نخست">
+          <img src="assets/mark.svg" width="44" height="44" alt=""><span><strong>قُبه</strong><small lang="en" dir="ltr">GHOBH</small></span>
+        </a>
+        <nav class="panel-nav" aria-label="منوی پنل همکاران">
+          <a href="#overview" data-route="overview"><span data-icon="overview"></span> نمای کلی</a>
+          <a href="#market" data-route="market"><span data-icon="market"></span> بازار همکاران</a>
+          <a href="#orders" data-route="orders"><span data-icon="orders"></span> سفارش‌ها</a>
+          <a href="#reports" data-route="reports"><span data-icon="report"></span> گزارش معاملات</a>
+        </nav>
+        <div class="sidebar-footer">
+          <a href="index.html" class="text-link">بازگشت به ویترین <span data-icon="arrow-left"></span></a>
+          <button type="button" id="logout" class="logout"><span data-icon="logout"></span> خروج از حساب</button>
+        </div>
+      </aside>
+
+      <div class="workspace">
+        <header class="workspace-bar">
+          <span>پنل همکاران</span>
+          <div class="header-actions">
+            <button type="button" class="icon-button theme-toggle" data-theme-toggle aria-label="نمای روشن" aria-pressed="false"><span data-icon="sun"></span><span data-icon="moon"></span></button>
+            <div class="account"><span class="avatar" aria-hidden="true">ق</span><span><strong>همکار قُبه</strong><small>حساب نمایشی</small></span></div>
+          </div>
+        </header>
+        <div class="workspace-inner">
+          <section id="view-overview" class="panel-view" aria-labelledby="overview-title" hidden>
+            <div class="dashboard-hero">
+              <div class="trade-photo" aria-hidden="true"></div>
+              <div>
+                <p class="eyebrow"><span aria-hidden="true">✦</span> بازار همکاران قُبه</p>
+                <h1 id="overview-title" tabindex="-1">پیشخوان همکاران</h1>
+                <p>نرخ‌های بازار، سفارش‌های در جریان و گزارش معاملات شما با قُبه</p>
+                <a class="button button-gold" href="#market">بازار همکاران <span data-icon="arrow-left"></span></a>
+              </div>
+            </div>
+            <div class="rate-section">
+              <div class="panel-heading"><h2>نرخ‌های بازار همکاران</h2><p class="quote-status"><span class="live-dot"></span> نرخ نمایشی <time data-quote-time></time></p></div>
+              <div class="dashboard-rates">
+                <article><span data-icon="activity"></span><div><h3>آب‌شده ۱۸ عیار</h3><p><strong data-quote="melted750"></strong> <small>تومان / گرم</small></p></div></article>
+                <article><span data-icon="activity"></span><div><h3>آب‌شده ۱۷ عیار</h3><p><strong data-quote="melted705"></strong> <small>تومان / گرم</small></p></div></article>
+                <article><span data-icon="activity"></span><div><h3>مظنهٔ طلا</h3><p><strong data-quote="mithqal"></strong> <small>تومان / مثقال</small></p></div></article>
+              </div>
+            </div>
+            <div class="summary-row">
+              <div><span class="tile-icon" data-icon="report"></span><p><span>ماندهٔ معاملات</span><strong data-balance></strong></p><a class="text-link" href="#reports">گزارش معاملات <span data-icon="arrow-left"></span></a></div>
+              <div><span class="tile-icon" data-icon="clock"></span><p><span>در حال پیگیری</span><strong data-active-count></strong></p><a class="text-link" href="#orders">همه سفارش‌ها <span data-icon="arrow-left"></span></a></div>
+            </div>
+            <section class="table-panel" aria-labelledby="recent-title">
+              <div class="panel-heading"><h2 id="recent-title">آخرین سفارش‌ها</h2><a class="text-link" href="#orders">مشاهدهٔ همه <span data-icon="arrow-left"></span></a></div>
+              <div id="recent-orders"></div>
+            </section>
+          </section>
+
+          <section id="view-market" class="panel-view" aria-labelledby="market-title" hidden>
+            <div class="view-heading">
+              <div><h1 id="market-title" tabindex="-1">بازار همکاران</h1><p>طلای آب‌شده و محصولات ویژهٔ همکاران</p></div>
+              <button type="button" class="button button-outline" id="sell-request"><span data-icon="plus"></span> درخواست فروش آب‌شده</button>
+            </div>
+            <p class="market-notice"><span class="quote-status"><span class="live-dot"></span> نرخ نمایشی <time data-quote-time></time></span><span>عیار و مبلغ نهایی، تسویه و تحویل پس از بررسی تلفنی هماهنگ می‌شود.</span></p>
+            <div class="market-grid" id="market-products"></div>
+          </section>
+
+          <section id="view-orders" class="panel-view" aria-labelledby="orders-title" hidden>
+            <div class="view-heading">
+              <div><h1 id="orders-title" tabindex="-1">سفارش‌ها</h1><p>درخواست‌های خرید و فروش و وضعیت هر سفارش</p></div>
+              <a class="button button-dark" href="#market"><span data-icon="plus"></span> سفارش جدید</a>
+            </div>
+            <section class="table-panel" aria-label="فهرست سفارش‌ها">
+              <div class="panel-heading">
+                <h2>همهٔ سفارش‌ها</h2>
+                <label class="inline-field">وضعیت <select id="order-status"><option value="all">همه وضعیت‌ها</option><option value="pending">در انتظار بررسی</option><option value="confirmed">تأیید شده</option><option value="completed">تسویه شده</option><option value="cancelled">لغو شده</option></select></label>
+              </div>
+              <div id="all-orders"></div>
+            </section>
+          </section>
+
+          <section id="view-reports" class="panel-view" aria-labelledby="reports-title" hidden>
+            <div class="view-heading"><div><h1 id="reports-title" tabindex="-1">گزارش معاملات</h1><p>خریدها، فروش‌ها و تسویه‌های ثبت‌شده با قُبه</p></div></div>
+            <div class="ledger-stats" id="report-stats"></div>
+            <section class="table-panel" aria-labelledby="transactions-title">
+              <div class="panel-heading">
+                <h2 id="transactions-title">جزئیات معاملات</h2>
+                <label class="inline-field">نوع ثبت <select id="report-kind"><option value="all">همهٔ ثبت‌ها</option><option value="buy">خرید</option><option value="sell">فروش</option><option value="payment">تسویه</option></select></label>
+              </div>
+              <div id="transactions"></div>
+            </section>
+            <p class="report-note">گزارش از روی معاملات قطعی و تسویه‌های ثبت‌شده پس از هماهنگی تلفنی تهیه می‌شود.</p>
+          </section>
+        </div>
+        <footer class="workspace-footer">قُبه · داده‌های نمایشی <a class="text-link" href="index.html#contact">تماس با فروشگاه</a></footer>
+      </div>
+    </div>
+  </main>
+
+  <template id="market-card">
+    <article class="market-card">
+      <div class="market-image"><span class="market-label"></span></div>
+      <div class="market-card-body">
+        <h2></h2><p class="market-fineness"></p><p class="market-meta"></p>
+        <div class="market-price"><p><small>نرخ هر گرم</small><br><strong data-market-quote></strong> <small>تومان</small></p></div>
+        <button type="button" class="button button-dark">ثبت سفارش خرید <span data-icon="arrow-left"></span></button>
+      </div>
+    </article>
+  </template>
+
+  <dialog class="dialog" id="order-dialog" aria-labelledby="order-dialog-title">
+    <form method="dialog" class="dialog-close"><button type="submit" class="icon-button" aria-label="بستن"><span data-icon="x"></span></button></form>
+    <div class="dialog-body">
+      <h2 id="order-dialog-title"></h2>
+      <p class="muted small" id="order-product-name"></p>
+      <form class="form-stack" id="order-form">
+        <div class="form-stack compact" id="sale-product-field" hidden>
+          <label for="sale-product">عیار طلای آب‌شده</label>
+          <select id="sale-product"><option value="m750">۱۸ عیار · ۷۵۰ از هزار</option><option value="m705">۱۷ عیار · ۷۰۵ از هزار</option></select>
+        </div>
+        <label for="order-weight">وزن (گرم)</label>
+        <input id="order-weight" type="text" inputmode="decimal" maxlength="12" required aria-describedby="weight-range">
+        <small id="weight-range" class="muted"></small>
+        <label for="order-notes">توضیحات (اختیاری)</label>
+        <textarea id="order-notes" maxlength="200" rows="2"></textarea>
+        <div class="estimate"><span>نرخ فعلی هر گرم</span><strong id="order-rate"></strong><span>برآورد سفارش</span><output id="order-estimate" for="order-weight sale-product">—</output></div>
+        <p class="small muted">درخواست برای هماهنگی تلفنی ثبت می‌شود. وزن و نرخ نهایی پس از بررسی مشخص می‌شوند.</p>
+        <p class="form-error" id="order-error" role="alert" hidden></p>
+        <button type="submit" class="button button-dark">ثبت درخواست <span data-icon="arrow-left"></span></button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="dialog" id="details-dialog" aria-labelledby="details-title">
+    <form method="dialog" class="dialog-close"><button type="submit" class="icon-button" aria-label="بستن"><span data-icon="x"></span></button></form>
+    <div class="dialog-body">
+      <h2 id="details-title">جزئیات سفارش <bdi dir="ltr" id="details-id"></bdi></h2>
+      <p id="details-status"></p>
+      <dl class="facts" id="details-facts"></dl>
+      <p class="small details-note" id="details-notes"></p>
+      <p class="small muted">برای پیگیری، شمارهٔ سفارش را در تماس تلفنی اعلام کنید.</p>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
